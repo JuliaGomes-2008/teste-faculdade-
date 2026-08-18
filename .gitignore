@@ -1,0 +1,5 @@
+lista-tarefas/
+├── index.html   # Estrutura da página
+├── style.css    # Estilos visuais
+├── script.js    # Lógica da aplicação
+└── README.md    # Este arquivo
